@@ -1,0 +1,2672 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Momo Ghar | Authentic Nepali Momo</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+
+/* =====================================
+   1. GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #c62828;
+    --secondary: #ffb300;
+    --dark: #211a16;
+    --light: #fffaf3;
+    --gray: #777;
+    --white: #ffffff;
+    --green: #287a42;
+    --shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: var(--gray);
+}
+
+/* =====================================
+   2. TOP ANNOUNCEMENT
+===================================== */
+
+.topbar {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* =====================================
+   3. HEADER
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 78px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--secondary);
+}
+
+.logo i {
+    margin-right: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-actions {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.nav-icon {
+    font-size: 19px;
+    position: relative;
+    cursor: pointer;
+}
+
+.cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    font-size: 10px;
+    padding: 3px 6px;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* =====================================
+   4. BUTTONS
+===================================== */
+
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #9d1d1d;
+    transform: translateY(-3px);
+}
+
+.btn-yellow {
+    background: var(--secondary);
+    color: var(--dark);
+}
+
+.btn-yellow:hover {
+    background: #e69d00;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    color: white;
+}
+
+/* =====================================
+   5. HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(20,10,5,0.88), rgba(20,10,5,0.15)),
+        url('https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1600') center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--secondary);
+}
+
+.hero p {
+    color: #eee;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-info {
+    display: flex;
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.hero-info h3 {
+    color: var(--secondary);
+    font-size: 25px;
+}
+
+.hero-info p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* =====================================
+   6. FEATURES
+===================================== */
+
+.features {
+    background: white;
+    padding: 35px 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature-item i {
+    color: var(--primary);
+    font-size: 27px;
+}
+
+.feature-item h4 {
+    font-size: 14px;
+}
+
+.feature-item p {
+    font-size: 12px;
+    color: var(--gray);
+}
+
+/* =====================================
+   7. ABOUT
+===================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 25px;
+    right: -20px;
+    background: var(--secondary);
+    padding: 20px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: var(--gray);
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-list {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.about-list li {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.about-list i {
+    color: var(--green);
+    margin-right: 10px;
+}
+
+/* =====================================
+   8. MENU SECTION
+===================================== */
+
+.menu-section {
+    background: #fff4e7;
+}
+
+.menu-categories {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.category-btn {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    background: white;
+    transition: 0.3s;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.menu-search {
+    display: flex;
+    max-width: 420px;
+    margin: 0 auto 40px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.menu-search input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+}
+
+.menu-search i {
+    padding: 15px;
+    color: var(--primary);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-image {
+    position: relative;
+    overflow: hidden;
+    height: 240px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
+
+.product-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--primary);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+}
+
+.product-details {
+    padding: 22px;
+}
+
+.product-details h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.product-details p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.rating {
+    color: #f5a623;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price {
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.add-cart {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 11px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.add-cart:hover {
+    background: var(--dark);
+}
+
+/* =====================================
+   9. SPECIAL OFFER
+===================================== */
+
+.offer-section {
+    background:
+        linear-gradient(rgba(30,10,5,0.8), rgba(30,10,5,0.8)),
+        url('https://images.unsplash.com/photo-1547592180-85f173990554?w=1400') center/cover;
+    color: white;
+    text-align: center;
+}
+
+.offer-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.offer-section p {
+    margin-bottom: 25px;
+    color: #eee;
+}
+
+/* =====================================
+   10. WHY CHOOSE US
+===================================== */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    text-align: center;
+    padding: 35px 25px;
+    background: white;
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-5px);
+}
+
+.why-card i {
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.why-card h3 {
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   11. TESTIMONIALS
+===================================== */
+
+.testimonials {
+    background: #fff4e7;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.review-card .stars {
+    color: #f5a623;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.customer-avatar {
+    width: 45px;
+    height: 45px;
+    background: var(--primary);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+}
+
+.customer h4 {
+    font-size: 14px;
+}
+
+.customer span {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* =====================================
+   12. GALLERY
+===================================== */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* =====================================
+   13. CONTACT SECTION
+===================================== */
+
+.contact-section {
+    background: #fff4e7;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.contact-info h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.contact-item i {
+    background: var(--primary);
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.contact-item p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary);
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+/* =====================================
+   14. FOOTER
+===================================== */
+
+footer {
+    background: #201814;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+.footer-grid p {
+    color: #bbb;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-grid h3 {
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.footer-grid ul {
+    list-style: none;
+}
+
+.footer-grid ul li {
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #bbb;
+}
+
+.footer-grid a:hover {
+    color: var(--secondary);
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    background: #3b302a;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--primary);
+}
+
+.footer-bottom {
+    border-top: 1px solid #443831;
+    padding-top: 20px;
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+}
+
+/* =====================================
+   15. CART SIDEBAR
+===================================== */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: 400px;
+    max-width: 100%;
+    height: 100vh;
+    background: white;
+    z-index: 2001;
+    padding: 25px;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.close-cart {
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 0;
+}
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.cart-item img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    font-size: 14px;
+}
+
+.cart-item-info p {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.quantity-controls button {
+    width: 25px;
+    height: 25px;
+    border: none;
+    background: #eee;
+    border-radius: 4px;
+}
+
+.remove-item {
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    margin-top: 5px;
+}
+
+.cart-footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* =====================================
+   16. CHECKOUT MODAL
+===================================== */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 3000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    width: 500px;
+    max-width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.modal-close {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+/* =====================================
+   17. BACK TO TOP
+===================================== */
+
+.back-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: var(--primary);
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.back-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =====================================
+   18. TOAST NOTIFICATION
+===================================== */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 100px);
+    background: #201814;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    z-index: 5000;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.toast.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+/* =====================================
+   19. NEWSLETTER
+===================================== */
+
+.newsletter {
+    background: var(--primary);
+    color: white;
+    padding: 55px 0;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.newsletter p {
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 480px;
+    margin: auto;
+    background: white;
+    border-radius: 7px;
+    padding: 5px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px;
+    min-width: 0;
+}
+
+.newsletter-form button {
+    border: none;
+    background: var(--secondary);
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+/* =====================================
+   20. RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 992px) {
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 5%;
+        gap: 20px;
+        display: none;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-badge {
+        right: 10px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero-info {
+        gap: 20px;
+    }
+
+    .why-grid,
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 34px;
+    }
+
+    .offer-section h2 {
+        font-size: 35px;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-info {
+        gap: 15px;
+    }
+
+    .hero-info h3 {
+        font-size: 20px;
+    }
+
+    .hero-buttons .btn {
+        padding: 11px 16px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .gallery-grid img {
+        height: 150px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* =====================================
+   21. ANIMATIONS
+===================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.hero-tag {
+    animation: floating 3s infinite;
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <i class="fas fa-motorcycle"></i>
+    Free delivery on orders above Rs. 1000!
+    | Fresh Nepali Taste, Every Day.
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <i class="fas fa-utensils"></i>
+            Momo<span>Ghar.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <div class="nav-icon cart-open">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                AUTHENTIC NEPALI FOOD
+            </span>
+
+            <h1>
+                Taste The Real
+                <span>Nepali Momo.</span>
+            </h1>
+
+            <p>
+                From the heart of Nepal to your plate.
+                Enjoy freshly prepared, delicious and
+                authentic Nepali momos with our special
+                homemade achar.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-yellow">
+                    Explore Menu
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Us
+                </a>
+            </div>
+
+            <div class="hero-info">
+
+                <div>
+                    <h3>15+</h3>
+                    <p>Momo Varieties</p>
+                </div>
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Fresh Ingredients</p>
+                </div>
+
+                <div>
+                    <h3>4.9</h3>
+                    <p>Customer Rating</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="container feature-grid">
+
+        <div class="feature-item">
+            <i class="fas fa-leaf"></i>
+            <div>
+                <h4>Fresh Ingredients</h4>
+                <p>Quality ingredients every day.</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-heart"></i>
+            <div>
+                <h4>Made With Love</h4>
+                <p>Homemade Nepali taste.</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-motorcycle"></i>
+            <div>
+                <h4>Fast Delivery</h4>
+                <p>Hot food at your doorstep.</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-star"></i>
+            <div>
+                <h4>Best Quality</h4>
+                <p>Delicious food and service.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800"
+                alt="Fresh Nepali dumplings"
+            >
+
+            <div class="about-badge">
+                <h2>100%</h2>
+                <span>Fresh & Tasty</span>
+            </div>
+        </div>
+
+        <div class="about-content">
+
+            <span class="hero-tag">OUR STORY</span>
+
+            <h2>
+                A Little Taste Of Nepal In Every Bite.
+            </h2>
+
+            <p>
+                Welcome to Momo Ghar, where every momo
+                tells a story of authentic Nepali flavor.
+                We believe great food brings people
+                together.
+            </p>
+
+            <p>
+                Our momos are prepared with fresh
+                ingredients, carefully selected spices
+                and delicious homemade achar.
+            </p>
+
+            <ul class="about-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    Freshly prepared momos
+                </li>
+
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    Authentic Nepali spices
+                </li>
+
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    Delicious homemade achar
+                </li>
+
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    Affordable prices
+                </li>
+            </ul>
+
+            <a href="#menu" class="btn">
+                Discover Our Menu
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="section menu-section" id="menu">
+
+    <div class="container">
+
+        <div class="section-title">
+            <span class="hero-tag">OUR SPECIAL MENU</span>
+            <h2>Explore Our Delicious Momos</h2>
+            <p>Choose your favorite momo and enjoy!</p>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="menu-search">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your favorite momo..."
+            >
+            <i class="fas fa-search"></i>
+        </div>
+
+        <!-- CATEGORIES -->
+        <div class="menu-categories">
+
+            <button class="category-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="category-btn" data-filter="steam">
+                Steam
+            </button>
+
+            <button class="category-btn" data-filter="fried">
+                Fried
+            </button>
+
+            <button class="category-btn" data-filter="special">
+                Special
+            </button>
+
+            <button class="category-btn" data-filter="vegetarian">
+                Vegetarian
+            </button>
+
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="product-grid">
+
+            <div class="product-card" data-category="steam">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600"
+                        alt="Chicken Steam Momo"
+                    >
+                    <span class="product-label">BEST SELLER</span>
+                </div>
+
+                <div class="product-details">
+                    <h3>Chicken Steam Momo</h3>
+                    <p>Soft and juicy chicken momos served with special achar.</p>
+
+                    <div class="rating">
+                        ★★★★★ (4.9)
+                    </div>
+
+                    <div class="product-bottom">
+                        <span class="price">Rs. 150</span>
+
+                        <button class="add-cart"
+                            data-name="Chicken Steam Momo"
+                            data-price="150"
+                            data-image="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600">
+                            <i class="fas fa-cart-plus"></i> Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="fried">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=600"
+                        alt="Chicken Fried Momo"
+                    >
+                    <span class="product-label">POPULAR</span>
+                </div>
+
+                <div class="product-details">
+                    <h3>Chicken Fried Momo</h3>
+                    <p>Crispy fried momos with delicious chicken filling.</p>
+
+                    <div class="rating">★★★★★ (4.8)</div>
+
+                    <div class="product-bottom">
+                        <span class="price">Rs. 180</span>
+
+                        <button class="add-cart"
+                            data-name="Chicken Fried Momo"
+                            data-price="180"
+                            data-image="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=600">
+                            <i class="fas fa-cart-plus"></i> Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="steam vegetarian">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+                        alt="Vegetable Steam Momo"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h3>Veg Steam Momo</h3>
+                    <p>Fresh vegetables wrapped in soft homemade dough.</p>
+
+                    <div class="rating">★★★★★ (4.7)</div>
+
+                    <div class="product-bottom">
+                        <span class="price">Rs. 120</span>
+
+                        <button class="add-cart"
+                            data-name="Veg Steam Momo"
+                            data-price="120"
+                            data-image="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600">
+                            <i class="fas fa-cart-plus"></i> Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="special">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
+                        alt="Jhol Momo"
+                    >
+                    <span class="product-label">CHEF SPECIAL</span>
+                </div>
+
+                <div class="product-details">
+                    <h3>Chicken Jhol Momo</h3>
+                    <p>Juicy momos dipped in our flavorful Nepali jhol.</p>
+
+                    <div class="rating">★★★★★ (5.0)</div>
+
+                    <div class="product-bottom">
+                        <span class="price">Rs. 200</span>
+
+                        <button class="add-cart"
+                            data-name="Chicken Jhol Momo"
+                            data-price="200"
+                            data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=600">
+                            <i class="fas fa-cart-plus"></i> Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="special">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=600"
+                        alt="Kothey Momo"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h3>Kothey Momo</h3>
+                    <p>Half-steamed and half-fried delicious momos.</p>
+
+                    <div class="rating">★★★★★ (4.8)</div>
+
+                    <div class="product-bottom">
+                        <span class="price">Rs. 190</span>
+
+                        <button class="add-cart"
+                            data-name="Kothey Momo"
+                            data-price="190"
+                            data-image="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=600">
+                            <i class="fas fa-cart-plus"></i> Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="vegetarian fried">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+                        alt="Veg Fried Momo"
+                    >
+                </div>
+
+                <div class="product-details">
+                    <h3>Veg Fried Momo</h3>
+                    <p>Crispy vegetarian momos with fresh vegetable filling.</p>
+
+                    <div class="rating">★★★★★ (4.6)</div>
+
+                    <div class="product-bottom">
+                        <span class="price">Rs. 150</span>
+
+                        <button class="add-cart"
+                            data-name="Veg Fried Momo"
+                            data-price="150"
+                            data-image="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600">
+                            <i class="fas fa-cart-plus"></i> Add
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- SPECIAL OFFER -->
+<section class="section offer-section">
+
+    <div class="container">
+
+        <span class="hero-tag">LIMITED TIME OFFER</span>
+
+        <h2>Good Food, Great Memories!</h2>
+
+        <p>
+            Order your favorite momos today and enjoy
+            a delicious experience with your family.
+        </p>
+
+        <a href="#menu" class="btn btn-yellow">
+            Order Now
+        </a>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Why Choose Momo Ghar?</h2>
+            <p>We serve happiness with every plate.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <i class="fas fa-utensils"></i>
+                <h3>Authentic Taste</h3>
+                <p>
+                    Enjoy traditional Nepali flavor
+                    in every delicious bite.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-seedling"></i>
+                <h3>Fresh Food</h3>
+                <p>
+                    We use fresh ingredients
+                    for delicious food.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h3>Affordable Price</h3>
+                <p>
+                    Delicious food at reasonable
+                    and pocket-friendly prices.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Our Food Gallery</h2>
+            <p>A little look at our delicious creations.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500" alt="Momo gallery 1">
+
+            <img src="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?w=500" alt="Momo gallery 2">
+
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="Momo gallery 3">
+
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Momo gallery 4">
+
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials" id="reviews">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>What Our Customers Say</h2>
+            <p>We love hearing from our happy customers.</p>
+        </div>
+
+        <div class="review-grid">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "The momos are really delicious.
+                    The achar is amazing. Highly recommended!"
+                </p>
+
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer One</h4>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "Best place to enjoy authentic
+                    Nepali momos with friends."
+                </p>
+
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer Two</h4>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "Affordable prices, fresh food
+                    and friendly service. Loved it!"
+                </p>
+
+                <div class="customer">
+                    <div class="customer-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4>Customer Three</h4>
+                        <span>Happy Customer</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <div class="container">
+
+        <h2>Stay Connected With Us!</h2>
+
+        <p>
+            Subscribe for exciting offers and
+            delicious food updates.
+        </p>
+
+        <form class="newsletter-form" id="newsletterForm">
+
+            <input
+                type="email"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+            <p>We would love to hear from you!</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Our Location</h4>
+                        <p>Butwal, Rupandehi, Nepal</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone Number</h4>
+                        <p>+977 9800000000</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email Address</h4>
+                        <p>momoghar@example.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Every Day: 10:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+
+                <a href="tel:+9779800000000" class="btn">
+                    <i class="fas fa-phone"></i>
+                    Call Us Now
+                </a>
+
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <h3>Send Us A Message</h3>
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    placeholder="Your Phone Number"
+                >
+
+                <textarea
+                    placeholder="Write your message..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <div class="footer-logo">
+                    Momo Ghar.
+                </div>
+
+                <p>
+                    Bringing authentic Nepali flavors
+                    to your table. Fresh, delicious
+                    and made with love.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://facebook.com" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://instagram.com" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://tiktok.com" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Our Menu</h3>
+                <ul>
+                    <li>Chicken Steam Momo</li>
+                    <li>Chicken Fried Momo</li>
+                    <li>Veg Momo</li>
+                    <li>Jhol Momo</li>
+                    <li>Kothey Momo</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Opening Hours</h3>
+                <ul>
+                    <li>Monday - Friday</li>
+                    <li>10 AM - 9 PM</li>
+                    <li>Saturday - Sunday</li>
+                    <li>10 AM - 9 PM</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Momo Ghar. All Rights Reserved.
+            | Made with ❤️ in Nepal.
+        </div>
+
+    </div>
+</footer>
+
+<!-- CART OVERLAY -->
+<div class="cart-overlay"></div>
+
+<!-- CART SIDEBAR -->
+<div class="cart-sidebar">
+
+    <div class="cart-header">
+        <h3>
+            <i class="fas fa-shopping-bag"></i>
+            Your Cart
+        </h3>
+
+        <span class="close-cart">
+            <i class="fas fa-times"></i>
+        </span>
+    </div>
+
+    <div class="cart-items">
+        <p style="text-align:center;color:#777;margin-top:50px;">
+            Your cart is empty.
+        </p>
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cartTotal">Rs. 0</span>
+        </div>
+
+        <button class="btn checkout-btn" style="width:100%;">
+            Proceed To Checkout
+            <i class="fas fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkoutModal">
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h2>Checkout</h2>
+
+            <span class="modal-close">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm">
+
+            <input
+                type="text"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="tel"
+                placeholder="Phone Number"
+                required
+            >
+
+            <textarea
+                placeholder="Delivery Address"
+                required
+            ></textarea>
+
+            <select
+                id="paymentMethod"
+                style="width:100%;padding:13px;margin:10px 0;border:1px solid #ddd;border-radius:6px;"
+                required
+            >
+                <option value="">Select Payment Method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="eSewa">eSewa</option>
+                <option value="Khalti">Khalti</option>
+            </select>
+
+            <button type="submit" class="btn" style="width:100%;">
+                Place Order
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+    Item added to your cart!
+</div>
+
+<!-- BACK TO TOP -->
+<a href="#home" class="back-top">
+    <i class="fas fa-arrow-up"></i>
+</a>
+
+<script>
+
+/* =====================================
+   1. DOCUMENT READY
+===================================== */
+
+$(document).ready(function() {
+
+    let cart = [];
+
+/* =====================================
+   2. MOBILE NAVIGATION
+===================================== */
+
+    $('.menu-toggle').click(function() {
+
+        $('.nav-links').toggleClass('active');
+
+        let icon = $(this).find('i');
+
+        if($('.nav-links').hasClass('active')) {
+            icon.removeClass('fa-bars');
+            icon.addClass('fa-times');
+        } else {
+            icon.removeClass('fa-times');
+            icon.addClass('fa-bars');
+        }
+
+    });
+
+    $('.nav-links a').click(function() {
+
+        $('.nav-links').removeClass('active');
+
+        $('.menu-toggle i')
+            .removeClass('fa-times')
+            .addClass('fa-bars');
+
+    });
+
+/* =====================================
+   3. CART OPEN
+===================================== */
+
+    $('.cart-open').click(function() {
+
+        $('.cart-sidebar').addClass('active');
+
+        $('.cart-overlay').addClass('active');
+
+    });
+
+/* =====================================
+   4. CART CLOSE
+===================================== */
+
+    function closeCart() {
+
+        $('.cart-sidebar').removeClass('active');
+
+        $('.cart-overlay').removeClass('active');
+
+    }
+
+    $('.close-cart, .cart-overlay').click(function() {
+
+        closeCart();
+
+    });
+
+/* =====================================
+   5. TOAST MESSAGE
+===================================== */
+
+    function showToast(message) {
+
+        $('#toast').text(message);
+
+        $('#toast').addClass('show');
+
+        setTimeout(function() {
+
+            $('#toast').removeClass('show');
+
+        }, 2500);
+
+    }
+
+/* =====================================
+   6. ADD TO CART
+===================================== */
+
+    $('.add-cart').click(function() {
+
+        let name = $(this).data('name');
+
+        let price = Number($(this).data('price'));
+
+        let image = $(this).data('image');
+
+        let existingItem = cart.find(item => item.name === name);
+
+        if(existingItem) {
+
+            existingItem.quantity++;
+
+        } else {
+
+            cart.push({
+                name: name,
+                price: price,
+                image: image,
+                quantity: 1
+            });
+
+        }
+
+        updateCart();
+
+        showToast(name + ' added to cart!');
+
+    });
+
+/* =====================================
+   7. UPDATE CART
+===================================== */
+
+    function updateCart() {
+
+        let cartHTML = '';
+
+        let total = 0;
+
+        let count = 0;
+
+        if(cart.length === 0) {
+
+            cartHTML = `
+                <p style="text-align:center;color:#777;margin-top:50px;">
+                    Your cart is empty.
+                </p>
+            `;
+
+        }
+
+        cart.forEach(function(item, index) {
+
+            let subtotal = item.price * item.quantity;
+
+            total += subtotal;
+
+            count += item.quantity;
+
+            cartHTML += `
+
+                <div class="cart-item">
+
+                    <img src="${item.image}" alt="${item.name}">
+
+                    <div class="cart-item-info">
+
+                        <h4>${item.name}</h4>
+
+                        <p>Rs. ${item.price}</p>
+
+                        <div class="quantity-controls">
+
+                            <button class="decrease" data-index="${index}">
+                                -
+                            </button>
+
+                            <span>${item.quantity}</span>
+
+                            <button class="increase" data-index="${index}">
+                                +
+                            </button>
+
+                        </div>
+
+                        <button class="remove-item" data-index="${index}">
+                            <i class="fas fa-trash"></i> Remove
+                        </button>
+
+                    </div>
+
+                </div>
+
+            `;
+
+        });
+
+        $('.cart-items').html(cartHTML);
+
+        $('.cart-count').text(count);
+
+        $('#cartTotal').text('Rs. ' + total.toLocaleString('en-IN'));
+
+    }
+
+/* =====================================
+   8. INCREASE QUANTITY
+===================================== */
+
+    $(document).on('click', '.increase', function() {
+
+        let index = $(this).data('index');
+
+        cart[index].quantity++;
+
+        updateCart();
+
+    });
+
+/* =====================================
+   9. DECREASE QUANTITY
+===================================== */
+
+    $(document).on('click', '.decrease', function() {
+
+        let index = $(this).data('index');
+
+        cart[index].quantity--;
+
+        if(cart[index].quantity <= 0) {
+
+            cart.splice(index, 1);
+
+        }
+
+        updateCart();
+
+    });
+
+/* =====================================
+   10. REMOVE PRODUCT
+===================================== */
+
+    $(document).on('click', '.remove-item', function() {
+
+        let index = $(this).data('index');
+
+        let name = cart[index].name;
+
+        cart.splice(index, 1);
+
+        updateCart();
+
+        showToast(name + ' removed from cart.');
+
+    });
+
+/* =====================================
+   11. CATEGORY FILTER
+===================================== */
+
+    $('.category-btn').click(function() {
+
+        $('.category-btn').removeClass('active');
+
+        $(this).addClass('active');
+
+        let filter = $(this).data('filter');
+
+        $('.product-card').each(function() {
+
+            let category = $(this).data('category');
+
+            if(filter === 'all' || category.split(' ').includes(filter)) {
+
+                $(this).fadeIn(300);
+
+            } else {
+
+                $(this).fadeOut(200);
+
+            }
+
+        });
+
+    });
+
+/* =====================================
+   12. PRODUCT SEARCH
+===================================== */
+
+    $('#searchInput').on('keyup', function() {
+
+        let search = $(this).val().toLowerCase();
+
+        $('.product-card').each(function() {
+
+            let name = $(this).find('h3').text().toLowerCase();
+
+            if(name.includes(search)) {
+
+                $(this).show();
+
+            } else {
+
+                $(this).hide();
+
+            }
+
+        });
+
+        $('.category-btn').removeClass('active');
+
+        $('.category-btn[data-filter="all"]').addClass('active');
+
+    });
+
+/* =====================================
+   13. CHECKOUT OPEN
+===================================== */
+
+    $('.checkout-btn').click(function() {
+
+        if(cart.length === 0) {
+
+            showToast('Your cart is empty!');
+
+            return;
+
+        }
+
+        $('#checkoutModal').addClass('active');
+
+    });
+
+/* =====================================
+   14. CHECKOUT CLOSE
+===================================== */
+
+    $('.modal-close').click(function() {
+
+        $('#checkoutModal').removeClass('active');
+
+    });
+
+    $('#checkoutModal').click(function(event) {
+
+        if(event.target === this) {
+
+            $(this).removeClass('active');
+
+        }
+
+    });
+
+/* =====================================
+   15. PLACE ORDER
+===================================== */
+
+    $('#checkoutForm').submit(function(event) {
+
+        event.preventDefault();
+
+        let customerName = $(this).find('input').eq(0).val();
+
+        let phone = $(this).find('input').eq(1).val();
+
+        let address = $(this).find('textarea').val();
+
+        let payment = $('#paymentMethod').val();
+
+        let total = cart.reduce(function(sum, item) {
+
+            return sum + (item.price * item.quantity);
+
+        }, 0);
+
+        let orderDetails = cart.map(function(item) {
+
+            return item.name + ' x ' + item.quantity;
+
+        }).join(', ');
+
+        let message = `Hello Momo Ghar! I want to place an order.
+
+Name: ${customerName}
+Phone: ${phone}
+Address: ${address}
+Payment: ${payment}
+
+Items: ${orderDetails}
+Total: Rs. ${total}`;
+
+        let whatsappNumber = '9779800000000';
+
+        let whatsappURL =
+            'https://wa.me/' +
+            whatsappNumber +
+            '?text=' +
+            encodeURIComponent(message);
+
+        window.open(whatsappURL, '_blank');
+
+        showToast('Opening WhatsApp to confirm your order!');
+
+        cart = [];
+
+        updateCart();
+
+        $('#checkoutForm')[0].reset();
+
+        $('#checkoutModal').removeClass('active');
+
+        closeCart();
+
+    });
+
+/* =====================================
+   16. CONTACT FORM
+===================================== */
+
+    $('#contactForm').submit(function(event) {
+
+        event.preventDefault();
+
+        let name = $(this).find('input').eq(0).val();
+
+        let email = $(this).find('input').eq(1).val();
+
+        let phone = $(this).find('input').eq(2).val();
+
+        let message = $(this).find('textarea').val();
+
+        let text = `Hello Momo Ghar!
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+
+Message: ${message}`;
+
+        let whatsappNumber = '9779800000000';
+
+        let url =
+            'https://wa.me/' +
+            whatsappNumber +
+            '?text=' +
+            encodeURIComponent(text);
+
+        window.open(url, '_blank');
+
+        showToast('Opening WhatsApp!');
+
+        this.reset();
+
+    });
+
+/* =====================================
+   17. NEWSLETTER
+===================================== */
+
+    $('#newsletterForm').submit(function(event) {
+
+        event.preventDefault();
+
+        showToast('Thank you for subscribing!');
+
+        this.reset();
+
+    });
+
+/* =====================================
+   18. BACK TO TOP
+===================================== */
+
+    $(window).scroll(function() {
+
+        if($(this).scrollTop() > 400) {
+
+            $('.back-top').addClass('show');
+
+        } else {
+
+            $('.back-top').removeClass('show');
+
+        }
+
+    });
+
+    $('.back-top').click(function() {
+
+        $('html, body').animate({
+
+            scrollTop: 0
+
+        }, 600);
+
+    });
+
+/* =====================================
+   19. SMOOTH SCROLL
+===================================== */
+
+    $('a[href^="#"]').not('[href="#"]').click(function(event) {
+
+        let target = $(this.getAttribute('href'));
+
+        if(target.length) {
+
+            event.preventDefault();
+
+            $('html, body').animate({
+
+                scrollTop: target.offset().top - 75
+
+            }, 600);
+
+        }
+
+    });
+
+/* =====================================
+   20. INITIAL CART
+===================================== */
+
+    updateCart();
+
+});
+
+</script>
+
+</body>
+</html>
